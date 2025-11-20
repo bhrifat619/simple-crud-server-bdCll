@@ -69,6 +69,3 @@ All user routes are prefixed with `/api/users`.
 
 ---
 
-## 🤝 Contribution
-
-Feel free to fork the repository and submit pull requests! All contributions are welcome.
